@@ -288,3 +288,16 @@ license = "документация ПАО Сбербанк; фрагменты 
   exclude = ["/changelog", "/video-tutorials", "/legal"]
   max_pages = 200
   selector = "article, .theme-doc-markdown, main"
+
+[[library]]
+id = "linnex"
+name = "Linnex"
+aliases = ["linnex", "лайнекс", "linnex mcp", "linnex memory"]
+description = "Linnex для ИИ-агентов: подключение MCP и OAuth, банки памяти проекта, индексация документов и семантический поиск RAG"
+homepage = "https://linnex.io/documentation/mcp/"
+license = "документация ООО «ЛАЙНЕКС», фрагменты со ссылкой на оригинал"
+  [[library.load]]
+  type = "html"
+  sitemap = "https://linnex.io/documentation/sitemap.xml"
+  include = ["/documentation/mcp/", "/documentation/mcp-prompts/", "/documentation/memory/", "/documentation/scenarios/rag/"]
+  selector = "article, main"
